@@ -2,6 +2,8 @@
 
 **Initial repository release: 1 December 2026.** This page describes the evidence available in this repository. Update it when a protocol is frozen, a run is recorded or a result is published, linking to the relevant artifact and revision.
 
+The [programme map](papers/README.md#programme-map) covers five papers and their separate investigations. The protocol and preparation statuses below concern AI-001 unless stated otherwise. The other papers' proposals remain in their linked publications; their absence as protocol files here does not mean they are absent from the programme.
+
 | Item | Status | Evidence |
 | --- | --- | --- |
 | Founding paper | Conceptual preprint, draft v0.4, 4 November 2026; no assigned DOI for this revision | [Canonical paper](https://research.counterproof.io/paper/agentic-institutions/), [version guide](papers/README.md) |

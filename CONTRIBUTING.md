@@ -1,6 +1,6 @@
 # Contributing
 
-Help make a specific question testable or a result easier to examine. Start with the [current status](STATUS.md) and [AI-001 outline](protocols/AI-001-correction-across-handovers.md).
+Help make a specific question testable or a result easier to examine. Start with the [programme map](papers/README.md#programme-map) and [current status](STATUS.md). Contributions may address any of the five papers or their connected questions. [AI-001](protocols/AI-001-correction-across-handovers.md) is the first outline filed here, not the only topic open to contributions.
 
 Open an issue for a proposed case, objection, correction or replication. Open a pull request for a concrete change. Include:
 

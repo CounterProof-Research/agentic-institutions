@@ -12,8 +12,9 @@ The programme asks how error detection, correction, handling, documentation and 
 
 - [Plain-language introduction](https://agenticinstitutions.com/introduction/) — the problem, first principles and proposed first test.
 - [Research status](STATUS.md) — what this repository currently contains and what remains to be done.
-- [First study outline: can a correction improve the next handover?](protocols/AI-001-correction-across-handovers.md) — a comparison with a competent simpler workflow, derived from the published proposal.
-- [Papers and context](papers/README.md) — paper versions, foundations, neighbouring work and the glossary.
+- [Programme map: five papers and their proposed investigations](papers/README.md#programme-map) — the founding study, clinical handovers, clinical report adjudication, health research, and settlements and payments.
+- [AI-001: can a correction improve the next handover?](protocols/AI-001-correction-across-handovers.md) — the first outline filed here, derived from the founding paper; software maintenance is its primary setting.
+- [Papers and context](papers/README.md) — source versions, connected questions, sibling programmes and background reading.
 
 ## What is here
 
@@ -26,7 +27,9 @@ The programme asks how error detection, correction, handling, documentation and 
 | [Corrections](corrections/README.md) | Make changes to claims and evidence traceable | Correction procedure and initial publication entry |
 | [Sources](sources/README.md) | Identify the public material used to prepare this repository | An excerpt of the founding paper's evaluation proposal, source metadata and file hashes |
 
-## The first comparison
+## AI-001 within the wider programme
+
+The repository begins with one outline from the founding paper's §7. The programme also includes separate proposals for clinical work, health research and agent payments, introduced in the [programme map](papers/README.md#programme-map). AI-001's handovers are between successive people or AI agents working on a task; it is distinct from *Correction Across Clinical Handovers*.
 
 Suppose a team corrects a mistake and saves the evidence. A new person or agent later faces a related decision. Does a structured correction procedure help them use that lesson better than dated notes, linked corrections and ordinary source checks already would?
 
@@ -36,7 +39,7 @@ The proposed first study holds the model and harness fixed and compares those ar
 
 ## Take part
 
-We welcome concrete ways to make the comparison informative: suitable cases with checkable answers, improvements to the simpler baseline, clearer measures, implementation help, replication and reasoned objections. A useful contribution explains what it would change and how that change could be checked. See [Contributing](CONTRIBUTING.md).
+We welcome concrete ways to develop and test any of the programme's proposals: suitable cases with checkable answers, improvements to a simpler baseline, clearer measures, implementation help, replication and reasoned objections. Identify the paper or protocol concerned. A useful contribution explains what it would change and how that change could be checked. See [Contributing](CONTRIBUTING.md).
 
 Results that support, challenge or leave a proposal unresolved all belong in the record. A test can justify continuing, revising a procedure or asking a more precise question. Keeping the evidence usable is part of the work.
 

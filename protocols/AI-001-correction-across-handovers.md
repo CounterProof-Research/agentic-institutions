@@ -6,6 +6,8 @@
 
 **Basis:** the founding paper *Agentic Institutions*, draft v0.4, [§7, Proposed evaluation](https://research.counterproof.io/paper/agentic-institutions/#7-proposed-evaluation); [local source excerpt](../sources/agentic-institutions-v0.4-section-7.md). This outline is distinct from paper v0.4 and has no DOI. See [programme status](../STATUS.md).
 
+**Place in the programme:** this is the first outline filed in this repository. A *handover* here means passing work and its records to a later person or AI agent; software maintenance is the primary setting. It is distinct from the separate paper [Correction Across Clinical Handovers](https://agenticinstitutions.com/papers/correction-across-clinical-handovers/). See the [programme map](../papers/README.md#programme-map) for the other papers and proposed investigations.
+
 ## Question and scope
 
 Does a structured correction procedure improve later decisions beyond competent, simpler archive repair and checking, at a worthwhile cost?
