@@ -1,0 +1,44 @@
+{
+  "captured_date": "2026-12-01",
+  "paper_version": "v0.4, 4 November 2026",
+  "sources": [
+    {
+      "url": "https://research.counterproof.io/paper/agentic-institutions/",
+      "final_url": "https://research.counterproof.io/paper/agentic-institutions/",
+      "retrieved_date": "2026-12-01",
+      "bytes": 105043,
+      "sha256": "f61f742835d03bf88cd2ddff2d96e2b01f35b2ef4e477722e3f0e5530bda8063"
+    },
+    {
+      "url": "https://research.counterproof.io/paper/v0.4-review-note-2026-11-04.md",
+      "final_url": "https://research.counterproof.io/paper/v0.4-review-note-2026-11-04.md",
+      "retrieved_date": "2026-12-01",
+      "bytes": 4646,
+      "sha256": "eaa0a2f89d8382838d64e2ba2cece5af7efb050813ac99a3a773c4a61461a86d"
+    },
+    {
+      "url": "https://agenticinstitutions.com/introduction/",
+      "final_url": "https://agenticinstitutions.com/introduction/",
+      "retrieved_date": "2026-12-01",
+      "bytes": 53083,
+      "sha256": "f3c15fb9131531c2d177865c21f4254051cb5d53e511604d1fdb49ac5a9f03e0"
+    },
+    {
+      "url": "https://agenticinstitutions.com/copyright/",
+      "final_url": "https://agenticinstitutions.com/copyright/",
+      "retrieved_date": "2026-12-01",
+      "bytes": 16703,
+      "sha256": "13e0c666ad3e504c38f0ff0edc54051952eb8d627770121fca9137442785ac60"
+    }
+  ],
+  "excerpts": [
+    {
+      "path": "sources/agentic-institutions-v0.4-section-7.md",
+      "sha256": "579ac91f6cd8f809c26864c3cd787ded17788418d9ad288c35aca52ec3f6f329"
+    },
+    {
+      "path": "sources/agentic-institutions-v0.4-section-7.html",
+      "sha256": "3ece4790b4a3d57d244de89370355283f3b8192e5fce8411bce167200d3b0de6"
+    }
+  ]
+}
